@@ -1,7 +1,7 @@
 /* Çerez izni ve Meta Pixel. Kabul edilmeden Meta'dan hiçbir şey yüklenmez.
    Pixel numarası boşken bildirim de çıkmaz. */
 (() => {
-  const PIXEL = '';
+  const PIXEL = '1177506048518816';
   if (!PIXEL) return;
   const oku = () => { try { return localStorage.getItem('cerez'); } catch { return null; } };
   const yaz = v => { try { localStorage.setItem('cerez', v); } catch {} };
