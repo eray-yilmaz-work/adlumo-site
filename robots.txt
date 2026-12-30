@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adlumo.com.tr/sitemap.xml
